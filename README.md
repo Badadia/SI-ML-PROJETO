@@ -1,6 +1,6 @@
 # Sistema Inteligente de Classificação — Previsão de Churn
 
-Projeto Prático da disciplina de Aprendizagem de Máquina (IFPE — ADS).  
+Projeto Prático da disciplina de Sistemas Inteligentes (IFPE — ADS).  
 O sistema resolve um problema real de **classificação binária** (*Telco Customer Churn* — previsão de cancelamento de clientes de telecomunicações) comparando **KNN**, **Árvore de Decisão** e o algoritmo **EXTRA (+1,0 ponto): XGBoost**.
 
 ---
